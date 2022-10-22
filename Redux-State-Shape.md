@@ -1,4 +1,5 @@
 ## Airbnb Store Shape:
+```
 store = {
   session: {},
   spots: {
@@ -70,3 +71,4 @@ store = {
     },
   },
 };
+```
